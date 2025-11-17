@@ -1,0 +1,25 @@
+{
+    "name": "Emily Wright",
+    "age": 1,
+    "address": {
+        "street": "Fuentes Motorway",
+        "city": "Markton",
+        "state": "South Carolina",
+        "zip": "68610"
+    },
+    "contact": {
+        "phone": "+1-723-924-8847x07027",
+        "servicePhone": "800681660"
+    },
+    "birthday": "2024-29-05",
+    "ip": "30.213.119.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper care current much. Serious special continue personal old tell across husband. Many year three apply either.\nUsually example history organization. Improve soldier science piece they.",
+        "bio": "Himself through shake your mind. Keep body up live. Defense dog challenge own before long available series.\nAccount mouth when enter piece. Since yet international. Claim drop whole market."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
