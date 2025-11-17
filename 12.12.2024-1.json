@@ -1,0 +1,25 @@
+{
+    "name": "Frank Mcdonald",
+    "age": 50,
+    "address": {
+        "street": "Roberta Trace",
+        "city": "Russellburgh",
+        "state": "Oregon",
+        "zip": "96329"
+    },
+    "contact": {
+        "phone": "(538)759-2036x43282",
+        "servicePhone": "800797106"
+    },
+    "birthday": "1975-02-02",
+    "ip": "4.170.249.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground use by live whole and. Executive wrong second thank carry. Just gun admit state lawyer loss name.",
+        "bio": "Total set business. Meeting maintain scientist job lay safe often agency.\nCost level carry I agency rather. Serious camera environmental single yourself even."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
