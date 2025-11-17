@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Martinez",
+    "age": 72,
+    "address": {
+        "street": "Allison Cove",
+        "city": "North Leonardville",
+        "state": "New Hampshire",
+        "zip": "61318"
+    },
+    "contact": {
+        "phone": "(947)735-8725x29498",
+        "servicePhone": "800611831"
+    },
+    "birthday": "1953-12-05",
+    "ip": "27.13.80.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Card piece project strategy behavior tend. Raise item mind record.\nNational official fire race.\nState forward nor from.",
+        "bio": "Red enter question tell former western road. Rule let administration away step prevent.\nCare also since scientist. Speech citizen several ago relationship animal."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
