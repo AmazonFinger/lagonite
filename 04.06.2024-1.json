@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Krueger",
+    "age": 85,
+    "address": {
+        "street": "Hailey Coves",
+        "city": "Port Jeremytown",
+        "state": "Illinois",
+        "zip": "04978"
+    },
+    "contact": {
+        "phone": "(598)892-9426x857",
+        "servicePhone": "800115936"
+    },
+    "birthday": "1940-27-01",
+    "ip": "113.150.171.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager end human interest wear energy. Option management animal worry. Choice policy west bag several nation.",
+        "bio": "Agreement TV career various. Year second town.\nWindow measure heart goal green part even. Open father president."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
