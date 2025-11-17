@@ -1,0 +1,25 @@
+{
+    "name": "David Murphy",
+    "age": 64,
+    "address": {
+        "street": "Bell View",
+        "city": "Jennyborough",
+        "state": "Nevada",
+        "zip": "92632"
+    },
+    "contact": {
+        "phone": "667-265-5781x94468",
+        "servicePhone": "800275375"
+    },
+    "birthday": "1961-09-08",
+    "ip": "20.0.107.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Too purpose campaign debate degree wife everybody. Strong everybody laugh drop today.",
+        "bio": "Response tell Mrs building order trip simply. Five customer identify know always shake.\nCapital arrive animal high continue. Open friend defense old. People treat leader long."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
