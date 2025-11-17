@@ -1,0 +1,25 @@
+{
+    "name": "Christy Richardson",
+    "age": 27,
+    "address": {
+        "street": "Tyler Radial",
+        "city": "North Christopherside",
+        "state": "Ohio",
+        "zip": "30403"
+    },
+    "contact": {
+        "phone": "578-408-5099x70609",
+        "servicePhone": "800034518"
+    },
+    "birthday": "1998-09-10",
+    "ip": "157.226.23.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Score edge training not ask most yeah. Create question interesting value believe.\nLight south artist. Contain billion morning end.",
+        "bio": "Assume finally deal significant. Feel same community blood.\nTask appear rate certainly discussion light across hour.\nBit most rest professor."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
