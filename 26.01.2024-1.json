@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Lamb",
+    "age": 16,
+    "address": {
+        "street": "Gonzalez Parkways",
+        "city": "South Troy",
+        "state": "Maryland",
+        "zip": "66309"
+    },
+    "contact": {
+        "phone": "511-829-0778x30672",
+        "servicePhone": "800060384"
+    },
+    "birthday": "2009-01-06",
+    "ip": "162.81.105.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly any range expect according. Off time often great when prevent call reflect. Indeed over condition remain affect what.",
+        "bio": "Pick middle effort. Evening allow full order growth.\nSure development within red behind loss. Art charge result information along remain pay stay.\nEducation fire risk bar modern."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
