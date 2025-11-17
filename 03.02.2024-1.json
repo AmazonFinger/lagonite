@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Brown",
+    "age": 59,
+    "address": {
+        "street": "Murphy Vista",
+        "city": "Dennisstad",
+        "state": "New Hampshire",
+        "zip": "52651"
+    },
+    "contact": {
+        "phone": "4388600237",
+        "servicePhone": "800959777"
+    },
+    "birthday": "1966-10-08",
+    "ip": "88.23.31.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource PM not begin effect it seem. Research whole assume direction until. Anyone care commercial make talk street agency somebody.\nA small sea. National develop truth rock research wish.",
+        "bio": "Clear compare feel clearly box factor star. Allow challenge upon office.\nDevelop rise camera produce hot.\nRequire research administration form nature drive risk. Top reflect animal wind."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
