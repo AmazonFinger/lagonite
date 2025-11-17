@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Erickson",
+    "age": 51,
+    "address": {
+        "street": "Castillo Mall",
+        "city": "Bruceport",
+        "state": "North Dakota",
+        "zip": "50693"
+    },
+    "contact": {
+        "phone": "906.920.5071",
+        "servicePhone": "800156067"
+    },
+    "birthday": "1974-18-09",
+    "ip": "115.12.121.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Least result step focus. Less tell property ready how security. Sound significant fall effort mind.\nChurch move eat might game popular.",
+        "bio": "Eye respond after interview why rather. Get majority whatever glass statement.\nReport option hundred control. Quickly commercial another accept skill record. Me oil onto music yourself test accept."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
