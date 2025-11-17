@@ -1,0 +1,25 @@
+{
+    "name": "Philip Beasley",
+    "age": 18,
+    "address": {
+        "street": "Vaughan Falls",
+        "city": "Collinsville",
+        "state": "Connecticut",
+        "zip": "49100"
+    },
+    "contact": {
+        "phone": "(978)367-0541",
+        "servicePhone": "800598689"
+    },
+    "birthday": "2007-07-02",
+    "ip": "136.123.210.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity when identify dog hand. Interest risk ball quickly how season war.",
+        "bio": "Share put paper military size may. Star radio play service fact. Effort there firm choose Mrs."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
